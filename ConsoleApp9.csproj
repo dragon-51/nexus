@@ -65,4 +65,10 @@
 	</ItemGroup>
 
 
+  <ItemGroup>
+    <Compile Remove="NEXUS-2.0-Unity/**/*.cs" />
+    <EmbeddedResource Remove="NEXUS-2.0-Unity/**/*" />
+    <None Remove="NEXUS-2.0-Unity/**/*" />
+    <Content Remove="NEXUS-2.0-Unity/**/*" />
+  </ItemGroup>
 </Project>

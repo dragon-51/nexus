@@ -1,0 +1,1632 @@
+fileFormatVersion: 2
+guid: 6a3e6f4343e08ad48ab5773be868adec
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6067139978066444507
+    second: oga-swm-mainchar-sheet-alpha_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 521
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52f37c4c5503dcba0800000000000000
+      internalID: -6067139978066444507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_1
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 521
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a9eabff271e7ac44964af51139705ab
+      internalID: -851522849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_2
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 521
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 396d9a3438b06a448bb8563abc6a6294
+      internalID: -1100590489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_3
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 521
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f39106811031a142982e92a454707a7
+      internalID: 1488644330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_4
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 521
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b586433002d81e4da2042923f383dc5
+      internalID: 1648049058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_5
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 495
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d296536d24aff654caa613c287691fe1
+      internalID: -503056065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_6
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 495
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2376725c3f5e044989ee6be9462e9f7
+      internalID: 1452207953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_7
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 495
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84af823ba0c0ad745beeb603158beb51
+      internalID: 2130331538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_8
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 495
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6376a6f5c48f7b347a06449c75664715
+      internalID: 1738794718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_9
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 495
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59b9a896600fdbc43b272779f2f574e8
+      internalID: -598686953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_10
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 469
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73566ef39bbe4ff4399989ac5fc28e82
+      internalID: 1051625840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_11
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 469
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f8557d9b426ab3408a88a0db5e09577
+      internalID: 1203685864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_12
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 469
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5ff3f76e83be424c8f17072d4838e5d
+      internalID: 156999833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_13
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 469
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ee99c088cea8f84d981dfcf3cc35062
+      internalID: -1272173740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_14
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 469
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b9245558fd588e4081eaf7995f4af4a
+      internalID: -520976529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_15
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 469
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 084879632ddcc6d4782ed8e32f1fe3b1
+      internalID: -1326422597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_16
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 469
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83c0a488ba355fe429fdc56aff19fd7d
+      internalID: 307830910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_17
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 469
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 877f3f664dc370f498210c792414637a
+      internalID: -2111447021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_18
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 443
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf082e3063bc4f24ea04afb7f93b8524
+      internalID: 2009584883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_19
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 443
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7a65c92adaa0f34291282bf9d4bab8a
+      internalID: 693257291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_20
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 443
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5036519bcadff44e9131397f6003a70
+      internalID: -502219216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_21
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 443
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbd86605a7113d74489080824603e52c
+      internalID: 1894684099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_22
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 443
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b565445357c605e45898fefe58782c1b
+      internalID: -563092546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_23
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 443
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83263f65eaba0484fadc9a6106f924a7
+      internalID: -2132358403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_24
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 443
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fbf1636c24473d40ba17a826f8ef98c
+      internalID: -944958717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_25
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 443
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96e476e2a8651f14f825872ee5846166
+      internalID: 1415920754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_26
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 417
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a99aca1e39c6294e88b8d77371bd006
+      internalID: -91447525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_27
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 417
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07df3fb8a2c82734d9c750491c14cd6b
+      internalID: 1116133186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_28
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 417
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 120d93dffe536da4689dfef40acc3da0
+      internalID: 1462053132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_29
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 417
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c803a3a151998c40a8bffb1d8646ef3
+      internalID: -401157167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_30
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 417
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9203f3e47823fa4090ddcaebb75448e
+      internalID: 1374482355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_31
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 391
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58482d88426ab1d4d9f8e57b0fb7abab
+      internalID: 198683644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_32
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 391
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1dd4a53142aaa154ea5d02163ad02a38
+      internalID: -1576606356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_33
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 365
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 919c723708bf49647aaf280b6f82b378
+      internalID: 1250662040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_34
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 365
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8176c622089f854ea4a8e49069e1356
+      internalID: -1535224394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_35
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 339
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7fd456cfdd65dd47b3ef6c797d476a5
+      internalID: -2099781486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_36
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 339
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3438a057e87ba441a9bb5d1e22ee91e
+      internalID: 1672422744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_37
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 313
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1010423e5d091241a35d565847de467
+      internalID: -1042797081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_38
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 313
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23ccbb2165694544faafe8c3362b2329
+      internalID: 1423091524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_39
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 287
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09a06d0ebe5228d42842d20dafaf784f
+      internalID: -2006596573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_40
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 287
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bc0ce3f8751a294d93929b023032873
+      internalID: 208336043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_41
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 261
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3a6529a0c34bf847824a2271dac5d72
+      internalID: 1245568846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_42
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 261
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25f8886b36454574898c1dd5114f4ff4
+      internalID: -966995112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_43
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 235
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07979b832ce1e45468622462e6c072fc
+      internalID: 1644174258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_44
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 235
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 988a376b1a647424aa90db5dec4beb3a
+      internalID: -1104472744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_45
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 209
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18a9f06420fb58e439dc009ebf0b9aa1
+      internalID: 719602539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_46
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 209
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bdf69c47ee8da740bd2f8ac71446f42
+      internalID: -528534670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_47
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 183
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0eb84e81df4ca3c48bb6bc5f973775f8
+      internalID: -932604364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_48
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 183
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd3944365f7571544a02391cee9313be
+      internalID: 1665060086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_49
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 157
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56e4ca8f6f0d7ae49a7e0ae7c6da2d79
+      internalID: -1452676042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_50
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 157
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9316e7dc5246124bb8f161ddd9f02e0
+      internalID: 1682359412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_51
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 131
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edc0d9c5b73f3f54eb5d25f8666be70d
+      internalID: -1051423203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_52
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 131
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1628bcfd13a6a24384e01890402716d
+      internalID: 185306693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_53
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 105
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d725590abef45de44a112b7f3b79ab43
+      internalID: 1472241893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_54
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 105
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3ad8e46c0e333b419697cc5c152db3a
+      internalID: -778620772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_55
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 79
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e65d1927a5b90f5448e558702c5bcd85
+      internalID: 2043092282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_56
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 79
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e19328ca339bda40917059dcd6a1fea
+      internalID: 294105676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_57
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 53
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 847d752fa901d454b89ef6ef8d104744
+      internalID: 23801429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_58
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 53
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9fbd8690bfc91448adba20f3067ee4d
+      internalID: -778749655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_59
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 27
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30eb420b895612d42a35e1369cbbbee5
+      internalID: 1993399956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_60
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 27
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad07848dde59b1f4ea29998f092989ed
+      internalID: 1483192361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_61
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3399111192db4d449a3795fa2806ff6
+      internalID: 705874297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_62
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 1
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 889764c6bb056694dac162ae9af652c6
+      internalID: -1526133509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_63
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 1
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ef2b0d0ed828794c9b882e7f0783e90
+      internalID: -1239975304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oga-swm-mainchar-sheet-alpha_64
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 1
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19c761565abba6a4cb78b79751cd15ab
+      internalID: -592894911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c29a3bb6f31f52b40af25b3b2d8467cc
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":34.0,"y":24.0},"gridSpriteOffset":{"x":1.0,"y":1.0},"gridSpritePadding":{"x":2.0,"y":2.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      oga-swm-mainchar-sheet-alpha_0: -6067139978066444507
+      oga-swm-mainchar-sheet-alpha_1: -851522849
+      oga-swm-mainchar-sheet-alpha_10: 1051625840
+      oga-swm-mainchar-sheet-alpha_11: 1203685864
+      oga-swm-mainchar-sheet-alpha_12: 156999833
+      oga-swm-mainchar-sheet-alpha_13: -1272173740
+      oga-swm-mainchar-sheet-alpha_14: -520976529
+      oga-swm-mainchar-sheet-alpha_15: -1326422597
+      oga-swm-mainchar-sheet-alpha_16: 307830910
+      oga-swm-mainchar-sheet-alpha_17: -2111447021
+      oga-swm-mainchar-sheet-alpha_18: 2009584883
+      oga-swm-mainchar-sheet-alpha_19: 693257291
+      oga-swm-mainchar-sheet-alpha_2: -1100590489
+      oga-swm-mainchar-sheet-alpha_20: -502219216
+      oga-swm-mainchar-sheet-alpha_21: 1894684099
+      oga-swm-mainchar-sheet-alpha_22: -563092546
+      oga-swm-mainchar-sheet-alpha_23: -2132358403
+      oga-swm-mainchar-sheet-alpha_24: -944958717
+      oga-swm-mainchar-sheet-alpha_25: 1415920754
+      oga-swm-mainchar-sheet-alpha_26: -91447525
+      oga-swm-mainchar-sheet-alpha_27: 1116133186
+      oga-swm-mainchar-sheet-alpha_28: 1462053132
+      oga-swm-mainchar-sheet-alpha_29: -401157167
+      oga-swm-mainchar-sheet-alpha_3: 1488644330
+      oga-swm-mainchar-sheet-alpha_30: 1374482355
+      oga-swm-mainchar-sheet-alpha_31: 198683644
+      oga-swm-mainchar-sheet-alpha_32: -1576606356
+      oga-swm-mainchar-sheet-alpha_33: 1250662040
+      oga-swm-mainchar-sheet-alpha_34: -1535224394
+      oga-swm-mainchar-sheet-alpha_35: -2099781486
+      oga-swm-mainchar-sheet-alpha_36: 1672422744
+      oga-swm-mainchar-sheet-alpha_37: -1042797081
+      oga-swm-mainchar-sheet-alpha_38: 1423091524
+      oga-swm-mainchar-sheet-alpha_39: -2006596573
+      oga-swm-mainchar-sheet-alpha_4: 1648049058
+      oga-swm-mainchar-sheet-alpha_40: 208336043
+      oga-swm-mainchar-sheet-alpha_41: 1245568846
+      oga-swm-mainchar-sheet-alpha_42: -966995112
+      oga-swm-mainchar-sheet-alpha_43: 1644174258
+      oga-swm-mainchar-sheet-alpha_44: -1104472744
+      oga-swm-mainchar-sheet-alpha_45: 719602539
+      oga-swm-mainchar-sheet-alpha_46: -528534670
+      oga-swm-mainchar-sheet-alpha_47: -932604364
+      oga-swm-mainchar-sheet-alpha_48: 1665060086
+      oga-swm-mainchar-sheet-alpha_49: -1452676042
+      oga-swm-mainchar-sheet-alpha_5: -503056065
+      oga-swm-mainchar-sheet-alpha_50: 1682359412
+      oga-swm-mainchar-sheet-alpha_51: -1051423203
+      oga-swm-mainchar-sheet-alpha_52: 185306693
+      oga-swm-mainchar-sheet-alpha_53: 1472241893
+      oga-swm-mainchar-sheet-alpha_54: -778620772
+      oga-swm-mainchar-sheet-alpha_55: 2043092282
+      oga-swm-mainchar-sheet-alpha_56: 294105676
+      oga-swm-mainchar-sheet-alpha_57: 23801429
+      oga-swm-mainchar-sheet-alpha_58: -778749655
+      oga-swm-mainchar-sheet-alpha_59: 1993399956
+      oga-swm-mainchar-sheet-alpha_6: 1452207953
+      oga-swm-mainchar-sheet-alpha_60: 1483192361
+      oga-swm-mainchar-sheet-alpha_61: 705874297
+      oga-swm-mainchar-sheet-alpha_62: -1526133509
+      oga-swm-mainchar-sheet-alpha_63: -1239975304
+      oga-swm-mainchar-sheet-alpha_64: -592894911
+      oga-swm-mainchar-sheet-alpha_7: 2130331538
+      oga-swm-mainchar-sheet-alpha_8: 1738794718
+      oga-swm-mainchar-sheet-alpha_9: -598686953
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

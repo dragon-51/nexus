@@ -302,3 +302,50 @@ Repositorio: [NEXUS](https://github.com/dragon-51/nexus)
 ## Estado del proyecto
 
 En desarrollo activo, con sistema de exploración 2D, combate, misiones y persistencia mediante SQL Server.
+## Release Candidate — v1.0.0-rc.1
+
+### Software Engineering Bootcamp 2026
+
+Primera versión candidata de NEXUS para las pruebas externas del Quality Assurance Day.
+
+### Mejoras realizadas
+
+- Corrección del cierre completo del videojuego.
+- Separación de la ejecución gráfica y la antigua versión de consola.
+- Verificación de la compilación sin errores.
+- Comprobación del guardado y recuperación de partidas.
+- Verificación del funcionamiento general del videojuego.
+
+### Instrucciones para QA Engineers
+
+1. Instalar los requisitos indicados en este README.
+2. Configurar la base de datos mediante el script SQL.
+3. Compilar y ejecutar el videojuego.
+4. Crear una partida utilizando un cadete de prueba.
+5. Verificar los controles, combate y exploración.
+6. Guardar la partida y cerrar el videojuego.
+7. Iniciar nuevamente NEXUS y recuperar la partida.
+8. Comprobar la conservación del progreso.
+9. Verificar que el botón Salir finalice correctamente la aplicación.
+
+### Datos de prueba
+
+- Nombre: CadeteQA
+- Edad: 20 años
+- Energía: 100
+- Estabilidad: 100
+- Mundo: QA-RC1
+
+No se requieren credenciales personales para jugar. La conexión SQL utiliza autenticación integrada de Windows.
+
+### Limitaciones conocidas
+
+- Los ajustes de sonido todavía no están implementados.
+- Existen advertencias de compilación pendientes.
+- Las pruebas automatizadas están pendientes.
+- La instalación en otros equipos y la verificación completa del CRUD requieren pruebas adicionales.
+- NEXUS 2.0 en Unity se encuentra en desarrollo experimental y no forma parte de esta Release Candidate.
+
+### Estado de la versión
+
+Versión candidata para evaluación externa, desarrollada con C#, Windows Forms, .NET 8 y SQL Server.

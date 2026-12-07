@@ -1,4 +1,4 @@
-﻿using ConsoleApp9;
+using ConsoleApp9;
 using System.Windows.Forms;
 using System;
 using System.Collections.Generic;
@@ -681,12 +681,12 @@ if (entropia > 5600 || _cadete.Salud <= 0)
     }
     class Program
     {
+        [STAThread]
         static void Main(string[] args)
         {
-            SistemaNexus juego = new SistemaNexus();
-            juego.Ejecutar();
-            Console.WriteLine("\nSimulación finalizada. Presione cualquier tecla para cerrar la ventana...");
-            Console.ReadKey(true);
+            Application.EnableVisualStyles();
+            Application.SetCompatibleTextRenderingDefault(false);
+            Application.Run(new menu_principal());
         }
     }
 }

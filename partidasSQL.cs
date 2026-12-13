@@ -26,14 +26,15 @@ namespace ConsoleApp9
 
 
 
-        public static void GuardarPartida(
+        public static int GuardarPartida(
             Cadete cadete,
             string mundo,
             int semilla,
             float x,
             float y,
             List<Enemigo2D>? enemigos = null,
-            bool misionCompletada = false)
+            bool misionCompletada = false,
+            int? idExistente=null)
 
 
         {
@@ -57,7 +58,26 @@ namespace ConsoleApp9
              @Energia, @Estabilidad, @Experiencia,
              @X, @Y, @Inventario,
              @Mundo, @Semilla, GETDATE())";
-
+                if (idExistente.HasValue)
+                {
+                    consulta = @"
+        UPDATE dbo.Partidas
+        SET NombreJugador = @Nombre,
+            Edad = @Edad,
+            Salud = @Salud,
+            SaludMaxima = @SaludMaxima,
+            Energia = @Energia,
+            Estabilidad = @Estabilidad,
+            Experiencia = @Experiencia,
+            PosicionX = @X,
+            PosicionY = @Y,
+            Inventario = @Inventario,
+            NombreMapa = @Mundo,
+            Semilla = @Semilla,
+            FechaGuardado = GETDATE()
+        OUTPUT INSERTED.Id
+        WHERE Id = @Id";
+                }
                 using SqlCommand comando =
                     new SqlCommand(consulta, conexion, transaccion);
 
@@ -92,8 +112,43 @@ namespace ConsoleApp9
                 comando.Parameters.AddWithValue("@Mundo", mundo);
                 comando.Parameters.AddWithValue("@Semilla", semilla);
 
-                int idPartida = Convert.ToInt32(
-                    comando.ExecuteScalar());
+                if (idExistente.HasValue)
+                {
+                    comando.Parameters.AddWithValue(
+                        "@Id", idExistente.Value);
+                }
+
+                object? resultado = comando.ExecuteScalar();
+
+                if (resultado == null || resultado == DBNull.Value)
+                {
+                    throw new InvalidOperationException(
+                        "No se encontró la partida.");
+                }
+
+                int idPartida = Convert.ToInt32(resultado);
+
+                if (idExistente.HasValue)
+                {
+                    string limpiarDatos = @"
+        DELETE FROM dbo.Inventario
+        WHERE IdPartida = @Id;
+
+        DELETE FROM dbo.Enemigos
+        WHERE IdPartida = @Id;
+
+        DELETE FROM dbo.Misiones
+        WHERE IdPartida = @Id;";
+
+                    using SqlCommand cmdLimpiar =
+                        new SqlCommand(
+                            limpiarDatos, conexion, transaccion);
+
+                    cmdLimpiar.Parameters.AddWithValue(
+                        "@Id", idPartida);
+
+                    cmdLimpiar.ExecuteNonQuery();
+                }
 
                 // Agrupar los objetos del inventario
                 Dictionary<string, int> objetos = new();
@@ -188,6 +243,7 @@ namespace ConsoleApp9
                 cmdMision.ExecuteNonQuery();
 
                 transaccion.Commit();
+                return idPartida;
             }
             catch
             {
@@ -195,7 +251,44 @@ namespace ConsoleApp9
                 throw;
             }
         }
+        public static void EliminarPartida(int idPartida)
+        {
+            using SqlConnection conexion = ObtenerConexion();
+            conexion.Open();
 
+            using SqlTransaction transaccion =
+                conexion.BeginTransaction();
+
+            try
+            {
+                string consulta = @"
+            DELETE FROM dbo.Inventario
+            WHERE IdPartida = @Id;
+
+            DELETE FROM dbo.Enemigos
+            WHERE IdPartida = @Id;
+
+            DELETE FROM dbo.Misiones
+            WHERE IdPartida = @Id;
+
+            DELETE FROM dbo.Partidas
+            WHERE Id = @Id;";
+
+                using SqlCommand comando =
+                    new SqlCommand(consulta, conexion, transaccion);
+
+                comando.Parameters.AddWithValue("@Id", idPartida);
+
+                comando.ExecuteNonQuery();
+
+                transaccion.Commit();
+            }
+            catch
+            {
+                transaccion.Rollback();
+                throw;
+            }
+        }
         public static DataTable ObtenerPartidas()
         {
             using SqlConnection conexion = ObtenerConexion();

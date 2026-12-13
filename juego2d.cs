@@ -85,6 +85,7 @@ namespace ConsoleApp9
         private int contadorAnimacion = 0;
         private bool mirandoDerecha = true;
         private bool misionCompletada = false;
+        private int? idPartidaActual = null;
 
 
         public juego2d(
@@ -102,7 +103,7 @@ namespace ConsoleApp9
             cadete = nuevoCadete;
             nombreMundo = mundo;
             semillaMundo = semilla;
-
+            idPartidaActual = idPartida;
             jugadorX = xGuardada;
             jugadorY = yGuardada;
 
@@ -387,14 +388,15 @@ namespace ConsoleApp9
                 {
 
 
-                    PartidaSQL.GuardarPartida(
+                    idPartidaActual=PartidaSQL.GuardarPartida(
                         cadete,
                         nombreMundo,
                         semillaMundo,
                         jugadorX,
                         jugadorY,
                         enemigos,
-                        misionCompletada
+                        misionCompletada,
+                        idPartidaActual
                     );
 
                     MessageBox.Show(

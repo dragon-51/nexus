@@ -344,7 +344,6 @@ No se requieren credenciales personales para jugar. La conexión SQL utiliza aut
 - Existen advertencias de compilación pendientes.
 - Las pruebas automatizadas están pendientes.
 - La instalación en otros equipos y la verificación completa del CRUD requieren pruebas adicionales.
-- NEXUS 2.0 en Unity se encuentra en desarrollo experimental y no forma parte de esta Release Candidate.
 
 ### Estado de la versión
 
